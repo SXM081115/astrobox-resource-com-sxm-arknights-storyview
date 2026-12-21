@@ -1,0 +1,133 @@
+{
+  "item": {
+    "id": "com.sxm.arknights.storyview",
+    "restype": "quick_app",
+    "name": "方舟剧情",
+    "description": "## 方舟剧情 · StoryView\n\n让泰拉世界的故事，随时在腕间展开。\n\n《方舟剧情》是一款专为小米手环和手表打造的《明日方舟》非官方离线剧情阅读器。收录主线、支线、故事集等 7 大分类、118 个章节组、1775 个剧情段。保留场景插图、角色头像、人物对白和互动选项，支持阅读进度保存、自动播放、三档速度调节及章节批量管理。\n\n### 使用方法\n\n1. 在手机 AstroBox 安装配套插件。\n2. 前往夸克网盘下载资源包，四个资源包均可独立导入，无需解压。\n3. 打开插件导入资源包，选择感兴趣的剧情，支持跨章节勾选和整章批量下发。\n4. 在手环打开「接收章节」，手机点击「下发已选」，等待传输完成。\n5. 返回书架即可离线阅读，点击正文翻页，或开启自动播放。\n\n无需时刻连接手机，随时随地重温属于你的泰拉往事。\n\n**博士，欢迎回到罗德岛。**",
+    "preview": [
+      "media/01-reading.jpg",
+      "media/02-resources.jpg",
+      "media/03-search.jpg",
+      "media/04-batch.jpg",
+      "media/05-review.jpg",
+      "media/06-transfer.jpg",
+      "media/07-choice.jpg",
+      "media/08-chapters.jpg",
+      "media/09-resume.jpg",
+      "media/10-playback.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/exec-f18fcf27-5e9b-4943-95ab-836139264f0a.webp",
+    "author": [
+      {
+        "name": "bandbbs_874728",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "资源包下载",
+      "url": "https://pan.quark.cn/s/b6c8198f2568",
+      "icon": "code"
+    },
+    {
+      "title": "推荐资源:罗德岛终端图标包",
+      "url": "https://abox.run/open?source=resv2&id=rhodesicons&provider=OfficialV2",
+      "icon": "book-open"
+    },
+    {
+      "title": "推荐资源:环上方舟",
+      "url": "https://abox.run/open?source=resv2&id=com.arknights.spoor.gacha&provider=OfficialV2",
+      "icon": "dev-to-logo"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-pro.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmrw5xring": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-pro.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmrw6": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-pro.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmb10": {
+      "version": "0.2.3",
+      "file_name": "downloads/StoryView-band.release.0.2.3.rpk",
+      "versionCode": 6
+    },
+    "xmb10nfc": {
+      "version": "0.2.3",
+      "file_name": "downloads/StoryView-band.release.0.2.3.rpk",
+      "versionCode": 6
+    },
+    "xmb10p": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-pro.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "0.2.3",
+      "file_name": "downloads/StoryView-band.release.0.2.3.rpk",
+      "versionCode": 6
+    },
+    "xmb11nfc": {
+      "version": "0.2.3",
+      "file_name": "downloads/StoryView-band.release.0.2.3.rpk",
+      "versionCode": 6
+    },
+    "xmb9": {
+      "version": "0.2.3",
+      "file_name": "downloads/StoryView-band.release.0.2.3.rpk",
+      "versionCode": 6
+    },
+    "xmb9p": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-pro.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmws4xring": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-watch.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmws441": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-watch.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmws4": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-watch.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmws541": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-watch.release.0.2.1.rpk",
+      "versionCode": 4
+    },
+    "xmws5": {
+      "version": "0.2.1",
+      "file_name": "downloads/StoryView-watch.release.0.2.1.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "required": [
+        {
+          "type": "plugin",
+          "id": "方舟剧情 · 档案终端"
+        }
+      ]
+    }
+  }
+}
